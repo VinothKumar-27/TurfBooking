@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Turf Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Turf Slot Booking</h1>
+
+    <input type="text" id="name" placeholder="Customer Name">
+    <input type="date" id="date">
+    <input type="text" id="time" placeholder="Time">
+    <input type="number" id="price" placeholder="Price">
+
+    <button onclick="addSlot()">Book Slot</button>
+
+    <h2>Booked Slots</h2>
+
+    <table>
+        <thead>
+        <tr>
+            <th>Name</th>
+            <th>Date</th>
+            <th>Time</th>
+            <th>Price</th>
+            <th>Actions</th>
+        </tr>
+        </thead>
+
+        <tbody id="slotTable"></tbody>
+    </table>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
